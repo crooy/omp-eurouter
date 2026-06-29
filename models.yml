@@ -1,0 +1,8 @@
+providers:
+  eurouter:
+    baseUrl: https://api.eurouter.ai/api/v1
+    apiKey: EUROUTER_API_KEY
+    api: openai-completions
+    authHeader: true
+    discovery:
+      type: openai-models-list
