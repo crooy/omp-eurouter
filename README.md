@@ -1,61 +1,29 @@
-# OMP overlays
+# omp-eurouter
 
-Personal [Oh My Pi](https://github.com/openmarch/omp) config: custom model providers first; room for skills and rules later.
+This is a placeholder project description. Please update this section with a brief explanation of what your project does.
 
-## EUrouter provider
-
-[EUrouter](https://www.eurouter.ai/) — OpenAI-compatible API, EU data residency.
-
-1. Create an API key at https://www.eurouter.ai/ (keys look like `eur_…`).
-2. Set `EUROUTER_API_KEY` in any OMP-supported location (first match wins):
-   - exported shell env
-   - `<cwd>/.env`
-   - `~/.omp/agent/.env`
-   - `~/.omp/.env`
-   - `~/.env`
-
-See `.env.sample`.
-
-## Install
+## Installation
 
 ```bash
-./scripts/install-models.sh
+# TODO: Add installation instructions.
+# Example:
+# git clone https://github.com/your-username/omp-eurouter.git
+# cd omp-eurouter
+# pip install -r requirements.txt
 ```
 
-Symlinks `models.yml` into `~/.omp/agent/models.yml`. Re-run after `git pull` if symlinked.
-
-If you already have a regular `models.yml` there, the script prints merge instructions instead of overwriting.
-
-## Use
-
-Model id format: `eurouter/<slug>` (slugs from EUrouter catalog, e.g. `deepseek-v4-flash`).
+## Usage
 
 ```bash
-omp --model eurouter/deepseek-v4-flash
-omp -p --model eurouter/mistral-large-3 "Say hello in three languages"
+# TODO: Add usage instructions.
+# Example:
+# python src/main.py --input data.csv
 ```
 
-Refresh catalog after install or key change:
+## Contributing
 
-```bash
-omp models refresh
-omp models find eurouter
-```
+Please see the [CONTRIBUTING.md](CONTRIBUTING.md) file for details on our code of conduct, and the process for submitting pull requests to us.
 
-## Optional project defaults
+## License
 
-OMP reads `<project>/.omp/config.yml`, not legacy `.pi/settings.json`:
-
-```yaml
-modelRoles:
-  default: eurouter/deepseek-v4-flash
-```
-
-## Updating
-
-```bash
-git pull
-./scripts/install-models.sh
-```
-
-Provider notes: [providers/eurouter/README.md](providers/eurouter/README.md)
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.

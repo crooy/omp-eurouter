@@ -1,4 +1,11 @@
 providers:
+  openrouter-compat:
+    baseUrl: https://openrouter.ai/api/v1
+    apiKey: OPENROUTER_API_KEY
+    api: openai-completions
+    authHeader: true
+    discovery:
+      type: openai-models-list
   eurouter:
     baseUrl: https://api.eurouter.ai/api/v1
     apiKey: EUROUTER_API_KEY
